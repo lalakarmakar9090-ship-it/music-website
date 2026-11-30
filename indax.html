@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🎵 Music World</h1>
+    <button id="themeBtn" class="theme-btn">☀️ Light Mode</button>
+
+    <p class="subtitle">Feel the Music</p>
+
+    <div class="player">
+        <img id="cover"
+        src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=500"
+        alt="Album Cover">
+
+        <h2 id="song-title">Dream Music</h2>
+        <p id="artist">Unknown Artist</p>
+
+        <audio id="audio"></audio>
+
+        <div class="progress-area">
+            <input type="range" id="progress" value="0">
+            <div class="time">
+                <span id="current">0:00</span>
+                <span id="duration">0:00</span>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button onclick="prevSong()">⏮</button>
+            <button id="playBtn" onclick="playPause()">▶</button>
+            <button onclick="nextSong()">⏭</button>
+        </div>
+
+        <h3>Music Playlist</h3>
+        <div id="playlist"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

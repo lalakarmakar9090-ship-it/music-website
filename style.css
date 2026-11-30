@@ -1,0 +1,159 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+h1 {
+    color: #00ffd5;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #aaa;
+    margin-bottom: 25px;
+}
+
+.player {
+    background: #202c3b;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 35px #0008;
+}
+
+#cover {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+#song-title {
+    margin-bottom: 8px;
+}
+
+#artist {
+    color: #aaa;
+    margin-bottom: 20px;
+}
+
+.progress-area input {
+    width: 100%;
+    accent-color: #00ffd5;
+    cursor: pointer;
+}
+
+.time {
+    display: flex;
+    justify-content: space-between;
+    color: #aaa;
+    font-size: 12px;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin: 20px 0;
+}
+
+button {
+    border: none;
+    background: #00ffd5;
+    color: #111;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#playBtn {
+    width: 60px;
+    height: 60px;
+    font-size: 25px;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+h3 {
+    margin: 20px 0;
+    text-align: left;
+}
+
+.song {
+    background: #344357;
+    padding: 13px;
+    margin: 8px 0;
+    border-radius: 10px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.song:hover {
+    background: #00a990;
+}
+
+.song.active {
+    background: #008f7b;
+}
+
+@media(max-width: 400px) {
+    #cover {
+        width: 180px;
+        height: 180px;
+    }
+}
+
+
+/* Dark Mode */
+body.dark-mode {
+    background: linear-gradient(135deg, #000000, #141414);
+    color: white;
+}
+
+.dark-mode .player {
+    background: #111111;
+    box-shadow: 0 10px 35px #000;
+}
+
+.dark-mode .song {
+    background: #252525;
+    color: white;
+}
+
+.dark-mode .song:hover {
+    background: #008f7b;
+}
+
+.theme-btn {
+    width: auto;
+    height: auto;
+    padding: 12px 20px;
+    border-radius: 25px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
